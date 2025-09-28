@@ -2,6 +2,6 @@
 * ~Survey live activity to see if it may improve better user interaction and user experience.~
     * Live Activities are designed for short-term, ongoing tasks—typically minutes to a few hours. Using them for events lasting a quarter (multiple days or weeks) is not appropriate per Apple’s guidelines.
 * Consider supporting distinct expiry lead time based on distinct item category.
-* Support duplicating an item.
-* Support moving an items from one emergency kit to another.
+* ~Support duplicating an item.~
+* ~Support moving an items from one emergency kit to another.~
 * Evaluate a viable way to allow syncing across devices (for instance, a mutual data storage shared across family members).
